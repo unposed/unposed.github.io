@@ -7,7 +7,7 @@
 <meta name="description" content="Mathis, Schüler mit Mathe- und Physik-LK aus NRW. Elektrotechnik, Embedded, Physik, Nachhilfe.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Kalam:wght@400;700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--paper:#eeece5;--sheet:#f6f4ee;--grid:#e2dfd6;--ink:#35383d;--blue:#3a5c8f;--red:#a95a4c;--mute:#6c7077;--rule:#e0ddd4;--bp:#24446e;--bpl:#d9e6f5;--bpg:#30547f}
 *{box-sizing:border-box;min-width:0}
@@ -47,8 +47,10 @@ figure{margin:18px 0 8px;padding:14px 14px 10px;border:1px solid var(--rule);bac
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
 .bp{margin:22px 0 8px}
 .bpwrap{overflow-x:auto;border-radius:3px}
-.bpwrap svg{display:block;min-width:600px;width:100%;height:auto;background-color:var(--bp);background-image:linear-gradient(var(--bpg) 1px,transparent 1px),linear-gradient(90deg,var(--bpg) 1px,transparent 1px);background-size:20px 20px}
-.bpwrap text{font-family:Kalam,cursive;fill:var(--bpl);font-size:15px}
+.bpwrap svg{display:block;min-width:620px;width:100%;height:auto}
+.bpwrap text{font-family:"Roboto Condensed","Arial Narrow",Arial,sans-serif;fill:#dbe7f5}
+.bpwrap .z{font-size:11px;text-anchor:middle}.bpwrap .s{font-size:11px;text-anchor:middle}.bpwrap .l{font-size:16px;font-style:italic;text-anchor:middle}
+.bpwrap .b{font-size:13px;text-anchor:middle}.bpwrap .t{font-size:13px}.bpwrap .th{font-size:13px;font-weight:700}.bpwrap .ttl{font-size:17px;font-weight:700}
 figcaption{font-size:15px;color:var(--mute);margin-top:6px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:6px 28px}
 .cols ul{margin:6px 0 0;padding-left:18px}
@@ -63,7 +65,7 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <div class="page">
 <aside>
 <h1>Mathis</h1>
-<p class="sub">Q1, Leistungskurse Mathe und Physik, Abitur 2028. Aus NRW. Will Elektrotechnik und Informationstechnik studieren.</p>
+<p class="sub">Q1, Leistungskurse Mathe und Physik, Abitur 2028, aus NRW. Ziel: Studium der Elektrotechnik und Informationstechnik.</p>
 <nav><a href="#facharbeit">Facharbeit</a><a href="#hackathon">Hackathon</a><a href="#praktika">Praktika</a><a href="#projekte">Projekte</a><a href="#ki">KI</a><a href="#nachhilfe">Nachhilfe</a><a href="#lernen">Was ich lerne</a></nav>
 <div class="links"><a href="https://github.com/unposed">GitHub: unposed</a></div>
 </aside>
@@ -78,35 +80,11 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section id="facharbeit">
 <h2>Facharbeit: elektromagnetisches Katapult</h2>
 <svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 6 C30 2,55 9,80 5 S130 3,148 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-<p>Für meine Facharbeit in Physik baue ich ein Katapult, bei dem Spulen einen Schlitten mit Magnet beschleunigen.</p><p>Die Frage: Wie stark sinkt die Endgeschwindigkeit, wenn der Schlitten schwerer wird, wenn die Spulen nach festen Zeiten statt per Hall-Sensor geschaltet werden?</p><p>Und lässt sich der Verlust mit einem Modell vorhersagen?</p>
-<p>Gesteuert wird über einen Arduino Mega, gemessen mit Hall-Sensoren und meinem Oszilloskop.</p><p>Geschrieben wird die Arbeit in LaTeX.</p>
+<p>Für meine Facharbeit in Physik baue ich ein Katapult, bei dem Spulen einen Schlitten mit Magnet beschleunigen.</p><p>Meine Forschungsfrage: Wie stark sinkt die Endgeschwindigkeit bei steigender Schlittenmasse, wenn die Spulen nach festen Zeiten statt per Hall-Sensor geschaltet werden? Und lässt sich dieser Verlust mit einem physikalischen Modell vorhersagen?</p>
+<p>Gesteuert wird das Katapult mit einem Arduino Mega, gemessen wird mit Hall-Sensoren und meinem Oszilloskop. Die Arbeit selbst schreibe ich in LaTeX.</p>
 <figure class="bp" style="border:0;padding:0;background:none">
-<div class="bpwrap"><svg viewBox="0 0 640 320" role="img" aria-label="Blaupause des Katapults: Netzteil und MOSFETs schalten drei Spulen entlang einer Schiene, Hall-Sensoren melden dem Arduino Mega, wo der Schlitten ist">
-<g fill="none" stroke="#d9e6f5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-<rect x="20" y="20" width="600" height="280" stroke-width="1"/>
-<rect x="34" y="34" width="112" height="40"/>
-<path d="M146 54 H520"/>
-<rect x="208" y="84" width="54" height="26"/><rect x="338" y="84" width="54" height="26"/><rect x="468" y="84" width="54" height="26"/>
-<path d="M235 54 V84 M365 54 V84 M495 54 V84 M235 110 V136 M365 110 V136 M495 110 V136"/>
-<rect x="40" y="186" width="560" height="10"/>
-<rect x="70" y="160" width="62" height="26" rx="2"/><rect x="86" y="166" width="30" height="14" stroke-dasharray="3 2"/>
-<path d="M140 150 H180 M172 145 L180 150 L172 155"/>
-<rect x="200" y="136" width="70" height="76" rx="3"/><path d="M208 140 L213 208"/><path d="M217 140 L222 208"/><path d="M226 140 L231 208"/><path d="M235 140 L240 208"/><path d="M244 140 L249 208"/><path d="M253 140 L258 208"/><path d="M262 140 L267 208"/><rect x="176" y="200" width="14" height="10"/><path d="M183 210 V250" stroke-dasharray="4 3"/><rect x="330" y="136" width="70" height="76" rx="3"/><path d="M338 140 L343 208"/><path d="M347 140 L352 208"/><path d="M356 140 L361 208"/><path d="M365 140 L370 208"/><path d="M374 140 L379 208"/><path d="M383 140 L388 208"/><path d="M392 140 L397 208"/><rect x="306" y="200" width="14" height="10"/><path d="M313 210 V250" stroke-dasharray="4 3"/><rect x="460" y="136" width="70" height="76" rx="3"/><path d="M468 140 L473 208"/><path d="M477 140 L482 208"/><path d="M486 140 L491 208"/><path d="M495 140 L500 208"/><path d="M504 140 L509 208"/><path d="M513 140 L518 208"/><path d="M522 140 L527 208"/><rect x="436" y="200" width="14" height="10"/><path d="M443 210 V250" stroke-dasharray="4 3"/><rect x="230" y="250" width="190" height="40"/>
-<path d="M176 250 H230 M306 250 V250 M436 250 H420" stroke-dasharray="4 3"/>
-<path d="M420 262 H590 V97 H522 M590 97" stroke-dasharray="4 3"/><path d="M468 97 H392 M338 97 H262" stroke-dasharray="4 3"/>
-<path d="M560 176 V214 M584 176 V214" stroke-dasharray="2 3"/>
-</g>
-<text x="90" y="59" text-anchor="middle">Netzteil ≤ 35 V</text>
-<text x="235" y="102" text-anchor="middle" font-size="13">MOSFET</text><text x="365" y="102" text-anchor="middle" font-size="13">MOSFET</text><text x="495" y="102" text-anchor="middle" font-size="13">MOSFET</text>
-<text x="235" y="230" text-anchor="middle">Spule 1</text><text x="365" y="230" text-anchor="middle">Spule 2</text><text x="495" y="230" text-anchor="middle">Spule 3</text>
-<text x="101" y="152" text-anchor="middle">Schlitten</text><text x="101" y="212" text-anchor="middle" font-size="13">Magnet</text>
-<text x="188" y="154">v</text>
-<text x="168" y="246" font-size="13">Hall</text>
-<text x="325" y="275" text-anchor="middle">Arduino Mega</text>
-<text x="572" y="170" text-anchor="middle" font-size="13">Messung v</text>
-<text x="606" y="290" text-anchor="end" font-size="13">Entwurf, nicht maßstäblich</text>
-</svg></div>
-<figcaption>Abb. 1: Aufbau als Blaupause. Die Hall-Sensoren melden dem Arduino, wo der Schlitten ist, der Arduino schaltet die Spulen über MOSFETs.</figcaption>
+<div class="bpwrap"><svg viewBox="0 0 720 400" role="img" aria-label="Technische Zeichnung des Katapults in Seitenansicht: Schiene, Schlitten mit Magnet, drei Spulen im Schnitt, Hall-Sensoren, Stückliste und Schriftfeld"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#dbe7f5" stroke-width="1"/></pattern><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9" fill="none" stroke="#dbe7f5" stroke-width="1.2"/></marker></defs><rect width="720" height="400" fill="#1e406c"/><rect x="10" y="10" width="700" height="380" stroke="#dbe7f5" fill="none" stroke-width="1"/><rect x="24" y="24" width="672" height="352" stroke="#dbe7f5" fill="none" stroke-width="2"/><text x="80" y="21" class="z">1</text><text x="80" y="388" class="z">1</text><text x="192" y="21" class="z">2</text><text x="192" y="388" class="z">2</text><path d="M136 10 V24 M136 376 V390" stroke="#dbe7f5" fill="none" stroke-width="1"/><text x="304" y="21" class="z">3</text><text x="304" y="388" class="z">3</text><path d="M248 10 V24 M248 376 V390" stroke="#dbe7f5" fill="none" stroke-width="1"/><text x="416" y="21" class="z">4</text><text x="416" y="388" class="z">4</text><path d="M360 10 V24 M360 376 V390" stroke="#dbe7f5" fill="none" stroke-width="1"/><text x="528" y="21" class="z">5</text><text x="528" y="388" class="z">5</text><path d="M472 10 V24 M472 376 V390" stroke="#dbe7f5" fill="none" stroke-width="1"/><text x="640" y="21" class="z">6</text><text x="640" y="388" class="z">6</text><path d="M584 10 V24 M584 376 V390" stroke="#dbe7f5" fill="none" stroke-width="1"/><text x="17" y="87" class="z">A</text><text x="703" y="87" class="z">A</text><text x="17" y="204" class="z">B</text><text x="703" y="204" class="z">B</text><path d="M10 141 H24 M696 141 H710" stroke="#dbe7f5" fill="none" stroke-width="1"/><text x="17" y="321" class="z">C</text><text x="703" y="321" class="z">C</text><path d="M10 259 H24 M696 259 H710" stroke="#dbe7f5" fill="none" stroke-width="1"/><path d="M46 156 H654" stroke="#dbe7f5" fill="none" stroke-width=".8" stroke-dasharray="18 4 3 4"/><rect x="56" y="150" width="584" height="12" stroke="#dbe7f5" fill="none" stroke-width="2"/><rect x="80" y="122" width="76" height="28" stroke="#dbe7f5" fill="none" stroke-width="2"/><rect x="96" y="127" width="44" height="18" stroke="#dbe7f5" fill="none" stroke-width="1.4"/><path d="M118 127 V145" stroke="#dbe7f5" fill="none" stroke-width="1.2"/><text x="107" y="140" class="s">N</text><text x="129" y="140" class="s">S</text><path d="M92 104 H168" stroke="#dbe7f5" fill="none" stroke-width="1.2" marker-end="url(#ar)"/><text x="176" y="108" class="l">v</text><path d="M260 92 V232" stroke="#dbe7f5" fill="none" stroke-width=".8" stroke-dasharray="14 3 3 3"/><rect x="228" y="112" width="64" height="30" fill="url(#hatch)" stroke="#dbe7f5" stroke-width="2"/><rect x="228" y="166" width="64" height="30" fill="url(#hatch)" stroke="#dbe7f5" stroke-width="2"/><rect x="194" y="166" width="14" height="9" fill="#dbe7f5"/><path d="M390 92 V232" stroke="#dbe7f5" fill="none" stroke-width=".8" stroke-dasharray="14 3 3 3"/><rect x="358" y="112" width="64" height="30" fill="url(#hatch)" stroke="#dbe7f5" stroke-width="2"/><rect x="358" y="166" width="64" height="30" fill="url(#hatch)" stroke="#dbe7f5" stroke-width="2"/><rect x="324" y="166" width="14" height="9" fill="#dbe7f5"/><path d="M520 92 V232" stroke="#dbe7f5" fill="none" stroke-width=".8" stroke-dasharray="14 3 3 3"/><rect x="488" y="112" width="64" height="30" fill="url(#hatch)" stroke="#dbe7f5" stroke-width="2"/><rect x="488" y="166" width="64" height="30" fill="url(#hatch)" stroke="#dbe7f5" stroke-width="2"/><rect x="454" y="166" width="14" height="9" fill="#dbe7f5"/><path d="M260 222 H390" stroke="#dbe7f5" fill="none" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="325" y="217" class="l">a</text><path d="M390 222 H520" stroke="#dbe7f5" fill="none" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="455" y="217" class="l">a</text><path d="M612 112 L600 150" stroke="#dbe7f5" fill="none" stroke-width="1"/><circle cx="612" cy="112" r="11" fill="#1e406c" stroke="#dbe7f5" stroke-width="1.4"/><text x="612" y="117" class="b">1</text><path d="M70 74 L98 122" stroke="#dbe7f5" fill="none" stroke-width="1"/><circle cx="70" cy="74" r="11" fill="#1e406c" stroke="#dbe7f5" stroke-width="1.4"/><text x="70" y="79" class="b">2</text><path d="M430 74 L404 112" stroke="#dbe7f5" fill="none" stroke-width="1"/><circle cx="430" cy="74" r="11" fill="#1e406c" stroke="#dbe7f5" stroke-width="1.4"/><text x="430" y="79" class="b">3</text><path d="M306 252 L327 175" stroke="#dbe7f5" fill="none" stroke-width="1"/><circle cx="306" cy="252" r="11" fill="#1e406c" stroke="#dbe7f5" stroke-width="1.4"/><text x="306" y="257" class="b">4</text><rect x="34" y="268" width="372" height="98" stroke="#dbe7f5" fill="none" stroke-width="1.4"/><path d="M34 286 H406" stroke="#dbe7f5" fill="none" stroke-width=".8"/><text x="42" y="283" class="th">Pos.</text><text x="80" y="283" class="th">Benennung</text><text x="374" y="283" class="th">Anz.</text><path d="M34 302 H406" stroke="#dbe7f5" fill="none" stroke-width=".8"/><text x="42" y="299" class="t">1</text><text x="80" y="299" class="t">Schiene</text><text x="374" y="299" class="t">1</text><path d="M34 318 H406" stroke="#dbe7f5" fill="none" stroke-width=".8"/><text x="42" y="315" class="t">2</text><text x="80" y="315" class="t">Schlitten mit Magnet</text><text x="374" y="315" class="t">1</text><path d="M34 334 H406" stroke="#dbe7f5" fill="none" stroke-width=".8"/><text x="42" y="331" class="t">3</text><text x="80" y="331" class="t">Spule</text><text x="374" y="331" class="t">3</text><path d="M34 350 H406" stroke="#dbe7f5" fill="none" stroke-width=".8"/><text x="42" y="347" class="t">4</text><text x="80" y="347" class="t">Hall-Sensor</text><text x="374" y="347" class="t">3</text><text x="42" y="363" class="t">5</text><text x="80" y="363" class="t">Arduino Mega und MOSFETs (nicht dargestellt)</text><text x="374" y="363" class="t">1</text><path d="M72 268 V366 M364 268 V366" stroke="#dbe7f5" fill="none" stroke-width=".8"/><rect x="420" y="268" width="266" height="98" stroke="#dbe7f5" fill="none" stroke-width="2"/><path d="M420 312 H686 M420 339 H686 M540 339 V366 M616 339 V366" stroke="#dbe7f5" fill="none" stroke-width="1"/><text x="430" y="290" class="ttl">Elektromagnetisches Katapult</text><text x="430" y="306" class="t">Seitenansicht, Spulen geschnitten</text><text x="430" y="330" class="t">Entwurf, nicht maßstäblich</text><text x="430" y="357" class="t">Gez. Mathis</text><text x="550" y="357" class="t">11/2026</text><text x="626" y="357" class="t">Blatt 1/1</text></svg></div>
+<figcaption>Abb. 1: Entwurf des Aufbaus als technische Zeichnung. Die Hall-Sensoren melden dem Arduino, wo der Schlitten ist. Der Arduino schaltet daraufhin die Spulen über MOSFETs.</figcaption>
 </figure>
 <p class="eq">E = ½ m v² &nbsp;⇒&nbsp; <b>v = √(2E / m)</b></p>
 <figure>
@@ -118,43 +96,43 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section id="hackathon">
 <h2>Hackathon</h2>
 <p class="note">2× gewonnen</p>
-<div class="entry"><div><h3>DigiCollab NRW <span class="tag">1. Platz</span></h3><p>Mit unserem Team den Prototyp HelpingHands gebaut (siehe Projekte).</p><p>Der Sieg brachte uns in die internationale Endrunde.</p></div></div>
-<div class="entry"><div><h3>Internationale Endrunde, Balıkesir (Türkei) <span class="tag">1. Platz</span></h3><p>Zwei Tage Hackathon mit Pitch vor einer Jury, auch hier gewonnen.</p></div></div>
+<div class="entry"><div><h3>DigiCollab NRW <span class="tag">1. Platz</span></h3><p>Mit unserem Team haben wir den Prototyp HelpingHands gebaut (siehe Projekte).</p><p>Der Sieg brachte uns in die internationale Endrunde.</p></div></div>
+<div class="entry"><div><h3>Internationale Endrunde, Balıkesir (Türkei) <span class="tag">1. Platz</span></h3><p>Nach zwei Tagen Hackathon und einem Pitch vor der Jury haben wir auch hier gewonnen.</p></div></div>
 </section>
 
 <section id="praktika">
 <h2>Praktika</h2>
 <svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 5 C35 8,60 2,90 6 S135 7,148 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-<div class="entry"><div><h3>DLR, Materialphysik <span class="tag">2 Wochen</span></h3><p>Eigene Dichtemessungen gemacht und Doktoranden bei der Analyse von Legierungen geholfen.</p></div></div>
-<div class="entry"><div><h3>Forschungszentrum Jülich, IFN-1 (Plasmaphysik) <span class="tag">3 Wochen</span></h3><p>Auswertung von Ellipsometrie-Messungen mit Python und Jupyter: Bestimmung der optischen Konstanten n und k von TZM-Proben mit und ohne Bor-Beschichtung, Verbesserung des vorhandenen Auswertungscodes.</p><p>Dazu habe ich mir Onepager zu Themen wie Tokamak, GDOES und Photomultipliern geschrieben.</p></div></div>
-<div class="entry"><div><h3>Rheinmetall Protection Systems, Lohmar <span class="tag">März 2027</span></h3><p>Qualitätssicherung, zugesagt.</p></div></div>
+<div class="entry"><div><h3>DLR, Materialphysik <span class="tag">2 Wochen</span></h3><p>Ich habe eigene Dichtemessungen durchgeführt und Doktoranden bei der Analyse von Legierungen geholfen.</p></div></div>
+<div class="entry"><div><h3>Forschungszentrum Jülich, IFN-1 (Plasmaphysik) <span class="tag">3 Wochen</span></h3><p>Ich habe Ellipsometrie-Messungen mit Python und Jupyter ausgewertet und dabei die optischen Konstanten n und k von TZM-Proben mit und ohne Bor-Beschichtung bestimmt. Außerdem habe ich den vorhandenen Auswertungscode verbessert.</p><p>Nebenbei habe ich Onepager zu Themen wie Tokamak, GDOES und Photomultipliern geschrieben.</p></div></div>
+<div class="entry"><div><h3>Rheinmetall Protection Systems, Lohmar <span class="tag">März 2027</span></h3><p>Praktikum in der Qualitätssicherung, bereits zugesagt.</p></div></div>
 </section>
 
 <section id="projekte">
 <h2>Projekte</h2>
 <svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 6 C25 3,60 8,95 4 S128 6,148 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-<div class="entry"><div><h3>HelpingHands und <a href="https://enkeln.store/">enkeln</a> <span class="tag">Hackathon</span></h3><p>Eine Plattform, über die ältere Menschen Hilfe im Alltag bestellen, zum Beispiel beim Einkaufen oder im Garten, und Leute aus der Nachbarschaft den Auftrag übernehmen.</p><p>Beim Hackathon-Prototyp HelpingHands war ich im Backend, vor allem für die Optimierung.</p><p>Das Team entwickelt die Idee jetzt als enkeln weiter, dort arbeite ich gerade im Bereich IT-Sicherheit mit.</p><p class="tech">Python, FastAPI, Supabase, Vercel · <a href="https://enkeln.store/">enkeln.store</a></p></div></div>
-<div class="entry"><div><h3><a href="https://github.com/unposed/Desk-Robot">Desk-Robot</a> <span class="tag">läuft</span></h3><p>Kleiner Roboter für den Schreibtisch mit animierten Augen auf einem OLED-Display.</p><p>Ein Fotowiderstand misst das Licht, wird es dunkel, schläft er ein.</p><p>Motoren kommen als Nächstes.</p><p class="tech">ESP32, SH1107 OLED, U8g2, N20-Motoren, PlatformIO</p></div></div>
+<div class="entry"><div><h3>HelpingHands und <a href="https://enkeln.store/">enkeln</a> <span class="tag">Hackathon</span></h3><p>Eine Plattform, über die ältere Menschen Hilfe im Alltag bestellen, zum Beispiel beim Einkaufen oder im Garten, und Leute aus der Nachbarschaft den Auftrag übernehmen.</p><p>Beim Hackathon-Prototyp HelpingHands war ich im Backend, vor allem für die Optimierung.</p><p>Das Team entwickelt die Idee jetzt als enkeln weiter. Dort arbeite ich gerade im Bereich IT-Sicherheit mit.</p><p class="tech">Python, FastAPI, Supabase, Vercel · <a href="https://enkeln.store/">enkeln.store</a></p></div></div>
+<div class="entry"><div><h3><a href="https://github.com/unposed/Desk-Robot">Desk-Robot</a> <span class="tag">läuft</span></h3><p>Ein kleiner Roboter für den Schreibtisch mit animierten Augen auf einem OLED-Display.</p><p>Ein Fotowiderstand misst das Licht. Wird es dunkel, schläft er ein.</p><p>Als Nächstes kommen Motoren dazu.</p><p class="tech">ESP32, SH1107 OLED, U8g2, N20-Motoren, PlatformIO</p></div></div>
 <div class="entry"><div><h3><a href="https://github.com/unposed/FocusTycoon">Focus Tycoon</a> <span class="tag">fertig</span></h3><p>Ein Spiel, in dem man für erledigte Aufgaben Gold bekommt und damit eine Inselwelt ausbaut.</p><p>Große Aufgaben werden per KI in kleine Schritte zerlegt.</p><p class="tech">Python, pygame, Gemini API</p></div></div>
 <div class="entry"><div><h3>Elektronik-Lernzettel <span class="tag">Lernmaterial</span></h3><p>Eine PDF-Reihe zu Dioden, Kondensatoren, Spannungsteilern, Pull-up-Widerständen, Transistoren und Spannungsreglern.</p><p>Die Schaltungsskizzen zeichnet eine eigene kleine Symbol-Bibliothek in Python.</p><p class="tech">Python, ReportLab</p></div></div>
 <div class="entry"><div><h3>Overview und Familienkalender <span class="tag">für mich</span></h3><p>Ein eigenes Dashboard, das Kalender, Mails und Aufgaben auf einer Seite zusammenfasst, und eine Kalender-Web-App für meine Familie.</p></div></div>
-<div class="entry"><div><h3>Linux-Setup <span class="tag">für mich</span></h3><p>Debian mit Hyprland, komplett selbst eingerichtet und in Git versioniert.</p><p>Den Stromverbrauch des Laptops habe ich von etwa 19,5 W auf 6 W gesenkt.</p></div></div>
+<div class="entry"><div><h3>Linux-Setup <span class="tag">für mich</span></h3><p>Debian mit Hyprland, komplett selbst eingerichtet und in Git versioniert.</p><p>Den Stromverbrauch meines Laptops habe ich dabei von etwa 19,5 W auf 6 W gesenkt.</p></div></div>
 </section>
 
 <section id="ki">
 <h2>KI</h2>
 <p class="note">ausprobieren, verstehen, damit bauen</p>
-<p>KI interessiert mich sehr und ich spiele sehr gerne mit Konzepten herum und beschäftige mich damit, wie sie funktioniert.</p><p>Mich interessiert dabei nicht nur das Ergebnis, sondern auch, wie man die KI so anleitet, dass etwas Brauchbares herauskommt.</p>
+<p>KI interessiert mich sehr. Ich spiele sehr gerne mit Konzepten herum und beschäftige mich damit, wie sie funktioniert.</p><p>Mich interessiert dabei nicht nur das Ergebnis, sondern auch, wie man die KI so anleitet, dass etwas Brauchbares herauskommt.</p>
 <div class="entry"><div><h3>Programmieren <span class="tag">Claude Code</span></h3><p>Den Hackathon haben wir mit Claude Code gewonnen.</p><p>Auch meine Web-Apps, das Dashboard und mein Linux-Setup sind so entstanden.</p></div></div>
-<div class="entry"><div><h3>Mathe und Physik</h3><p>Herleitungen nachvollziehen, eigene Übungsklausuren mit Lösungen erstellen und Messdaten auswerten, wie bei der Ellipsometrie im Praktikum.</p></div></div>
-<div class="entry"><div><h3>Videos</h3><p>Eine eigene Pipeline, die aus einer Idee ein fertiges Erklärvideo macht: Skript, Animation, Sprachausgabe und Rendern auf meinem eigenen Rechner.</p></div></div>
-<div class="entry"><div><h3>Lernen</h3><p>Lernzettel, ein eigener LaTeX-Lernkurs und Aufgabenblätter für die Nachhilfe.</p></div></div>
+<div class="entry"><div><h3>Mathe und Physik</h3><p>Ich lasse mir Herleitungen erklären, erstelle eigene Übungsklausuren mit Lösungen und werte Messdaten aus, wie bei der Ellipsometrie im Praktikum.</p></div></div>
+<div class="entry"><div><h3>Videos</h3><p>Ich habe eine eigene Pipeline gebaut, die aus einer Idee ein fertiges Erklärvideo macht: Skript, Animation, Sprachausgabe und Rendern auf meinem eigenen Rechner.</p></div></div>
+<div class="entry"><div><h3>Lernen</h3><p>Mit KI erstelle ich Lernzettel, Aufgabenblätter für die Nachhilfe und einen eigenen LaTeX-Lernkurs.</p></div></div>
 </section>
 
 <section id="nachhilfe">
 <h2>Nachhilfe</h2>
 <p class="note">Mathe, Klasse 5 bis 10</p>
-<p>Ich gebe regelmäßig Mathe-Nachhilfe für mehrere Schüler, zum Beispiel zu Termen und Gleichungen, Wahrscheinlichkeit, Winkeln oder dem Satz des Pythagoras.</p><p>Dafür erstelle ich eigene Aufgabensammlungen mit Stufen von leicht bis sehr schwer und am Ende eine Probeklausur.</p><p>Für die Oberstufe schreibe ich mir eigene Übungsklausuren in LaTeX, mit Lösungsteil und Bewertungseinheiten.</p>
+<p>Ich gebe regelmäßig Mathe-Nachhilfe für mehrere Schüler, zum Beispiel zu Termen und Gleichungen, Wahrscheinlichkeit, Winkeln oder dem Satz des Pythagoras.</p><p>Dafür erstelle ich eigene Aufgabensammlungen in Stufen von leicht bis sehr schwer, jeweils mit einer Probeklausur am Ende.</p><p>Für die Oberstufe schreibe ich mir eigene Übungsklausuren in LaTeX, mit Lösungsteil und Bewertungseinheiten.</p>
 </section>
 
 <section id="lernen">
