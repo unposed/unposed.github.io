@@ -37,7 +37,7 @@ h3{font-size:19px;margin:0}
 .entry{padding:16px 0;border-top:1px solid var(--rule)}
 .entry:last-child{border-bottom:1px solid var(--rule)}
 .tag{font-family:Kalam,cursive;font-weight:400;color:var(--blue);font-size:17px;margin-left:6px;white-space:nowrap}
-.entry p{margin:4px 0 0}
+.entry p{margin:6px 0 0}
 .tech{color:var(--mute);font-size:15px}
 .eq{font-size:22px;font-style:italic;margin:14px 0;white-space:nowrap;overflow-x:auto}
 .eq b{font-weight:600;color:var(--blue)}
@@ -66,16 +66,16 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <main>
 <section class="intro">
 <p class="note">Hallo!</p>
-<p>Ich bin Mathis, gehe in die Q1 und habe Mathe und Physik als Leistungskurse. Am meisten Spaß machen mir Sachen, bei denen Physik und Programmieren zusammenkommen: ein Katapult für meine Facharbeit, ein kleiner Roboter mit ESP32 oder die Auswertung von Messdaten wie in meinem Praktikum am Forschungszentrum Jülich. Nebenbei gebe ich Mathe-Nachhilfe.</p>
-<p>Außerdem interessiere ich mich sehr für KI. Ich probiere viel mit Claude aus, vom Programmieren über Mathe bis zur Videoproduktion.</p>
-<p>Nach dem Abitur 2028 will ich Elektrotechnik studieren. Hier sammle ich, was ich bisher gemacht habe.</p>
+<p>Ich bin Mathis, gehe in die Q1 und habe Mathe und Physik als Leistungskurse.</p><p>Am meisten Spaß machen mir Sachen, bei denen Physik und Programmieren zusammenkommen: ein Katapult für meine Facharbeit, ein kleiner Roboter mit ESP32 oder die Auswertung von Messdaten wie in meinem Praktikum am Forschungszentrum Jülich.</p><p>Nebenbei gebe ich Mathe-Nachhilfe.</p>
+<p>Außerdem interessiere ich mich sehr für KI.</p><p>Ich probiere viel mit Claude aus, vom Programmieren über Mathe bis zur Videoproduktion.</p>
+<p>Nach dem Abitur 2028 will ich Elektrotechnik studieren.</p><p>Hier sammle ich, was ich bisher gemacht habe.</p>
 </section>
 
 <section id="facharbeit">
 <h2>Facharbeit: elektromagnetisches Katapult</h2>
 <svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 6 C30 2,55 9,80 5 S130 3,148 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-<p>Für meine Facharbeit in Physik baue ich ein Katapult, bei dem Spulen einen Schlitten mit Magnet beschleunigen. Die Frage: Wie stark sinkt die Endgeschwindigkeit, wenn der Schlitten schwerer wird, wenn die Spulen nach festen Zeiten statt per Hall-Sensor geschaltet werden? Und lässt sich der Verlust mit einem Modell vorhersagen?</p>
-<p>Gesteuert wird über einen Arduino Mega, gemessen mit Hall-Sensoren und meinem Oszilloskop. Geschrieben wird die Arbeit in LaTeX.</p>
+<p>Für meine Facharbeit in Physik baue ich ein Katapult, bei dem Spulen einen Schlitten mit Magnet beschleunigen.</p><p>Die Frage: Wie stark sinkt die Endgeschwindigkeit, wenn der Schlitten schwerer wird, wenn die Spulen nach festen Zeiten statt per Hall-Sensor geschaltet werden?</p><p>Und lässt sich der Verlust mit einem Modell vorhersagen?</p>
+<p>Gesteuert wird über einen Arduino Mega, gemessen mit Hall-Sensoren und meinem Oszilloskop.</p><p>Geschrieben wird die Arbeit in LaTeX.</p>
 <p class="eq">E = ½ m v² &nbsp;⇒&nbsp; <b>v = √(2E / m)</b></p>
 <figure>
 <div class="fig"><svg id="plot" role="img" aria-label="Diagramm: v sinkt mit steigender Masse m, zwei Kurven für unterschiedliche Energie"></svg></div>
@@ -86,7 +86,7 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section id="hackathon">
 <h2>Hackathon</h2>
 <p class="note">2× gewonnen</p>
-<div class="entry"><div><h3>DigiCollab NRW <span class="tag">1. Platz</span></h3><p>Mit unserem Team den Prototyp HelpingHands gebaut (siehe Projekte). Der Sieg brachte uns in die internationale Endrunde.</p></div></div>
+<div class="entry"><div><h3>DigiCollab NRW <span class="tag">1. Platz</span></h3><p>Mit unserem Team den Prototyp HelpingHands gebaut (siehe Projekte).</p><p>Der Sieg brachte uns in die internationale Endrunde.</p></div></div>
 <div class="entry"><div><h3>Internationale Endrunde, Balıkesir (Türkei) <span class="tag">1. Platz</span></h3><p>Zwei Tage Hackathon mit Pitch vor einer Jury, auch hier gewonnen.</p></div></div>
 </section>
 
@@ -94,26 +94,26 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <h2>Praktika</h2>
 <svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 5 C35 8,60 2,90 6 S135 7,148 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
 <div class="entry"><div><h3>DLR, Materialphysik <span class="tag">2 Wochen</span></h3><p>Eigene Dichtemessungen gemacht und Doktoranden bei der Analyse von Legierungen geholfen.</p></div></div>
-<div class="entry"><div><h3>Forschungszentrum Jülich, IFN-1 (Plasmaphysik) <span class="tag">3 Wochen</span></h3><p>Auswertung von Ellipsometrie-Messungen mit Python und Jupyter: Bestimmung der optischen Konstanten n und k von TZM-Proben mit und ohne Bor-Beschichtung, Verbesserung des vorhandenen Auswertungscodes. Dazu habe ich mir Onepager zu Themen wie Tokamak, GDOES und Photomultipliern geschrieben.</p></div></div>
+<div class="entry"><div><h3>Forschungszentrum Jülich, IFN-1 (Plasmaphysik) <span class="tag">3 Wochen</span></h3><p>Auswertung von Ellipsometrie-Messungen mit Python und Jupyter: Bestimmung der optischen Konstanten n und k von TZM-Proben mit und ohne Bor-Beschichtung, Verbesserung des vorhandenen Auswertungscodes.</p><p>Dazu habe ich mir Onepager zu Themen wie Tokamak, GDOES und Photomultipliern geschrieben.</p></div></div>
 <div class="entry"><div><h3>Rheinmetall Protection Systems, Lohmar <span class="tag">März 2027</span></h3><p>Qualitätssicherung, zugesagt.</p></div></div>
 </section>
 
 <section id="projekte">
 <h2>Projekte</h2>
 <svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 6 C25 3,60 8,95 4 S128 6,148 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-<div class="entry"><div><h3>HelpingHands und <a href="https://enkeln.store/">enkeln</a> <span class="tag">Hackathon</span></h3><p>Eine Plattform, über die ältere Menschen Hilfe im Alltag bestellen, zum Beispiel beim Einkaufen oder im Garten, und Leute aus der Nachbarschaft den Auftrag übernehmen. Beim Hackathon-Prototyp HelpingHands war ich im Backend, vor allem für die Optimierung. Das Team entwickelt die Idee jetzt als enkeln weiter, dort arbeite ich gerade im Bereich IT-Sicherheit mit.</p><p class="tech">Python, FastAPI, Supabase, Vercel · <a href="https://enkeln.store/">enkeln.store</a></p></div></div>
-<div class="entry"><div><h3><a href="https://github.com/unposed/Desk-Robot">Desk-Robot</a> <span class="tag">läuft</span></h3><p>Kleiner Roboter für den Schreibtisch mit animierten Augen auf einem OLED-Display. Ein Fotowiderstand misst das Licht, wird es dunkel, schläft er ein. Motoren kommen als Nächstes.</p><p class="tech">ESP32, SH1107 OLED, U8g2, N20-Motoren, PlatformIO</p></div></div>
-<div class="entry"><div><h3><a href="https://github.com/unposed/FocusTycoon">Focus Tycoon</a> <span class="tag">fertig</span></h3><p>Ein Spiel, in dem man für erledigte Aufgaben Gold bekommt und damit eine Inselwelt ausbaut. Große Aufgaben werden per KI in kleine Schritte zerlegt.</p><p class="tech">Python, pygame, Gemini API</p></div></div>
-<div class="entry"><div><h3>Elektronik-Lernzettel <span class="tag">Lernmaterial</span></h3><p>Eine PDF-Reihe zu Dioden, Kondensatoren, Spannungsteilern, Pull-up-Widerständen, Transistoren und Spannungsreglern. Die Schaltungsskizzen zeichnet eine eigene kleine Symbol-Bibliothek in Python.</p><p class="tech">Python, ReportLab</p></div></div>
+<div class="entry"><div><h3>HelpingHands und <a href="https://enkeln.store/">enkeln</a> <span class="tag">Hackathon</span></h3><p>Eine Plattform, über die ältere Menschen Hilfe im Alltag bestellen, zum Beispiel beim Einkaufen oder im Garten, und Leute aus der Nachbarschaft den Auftrag übernehmen.</p><p>Beim Hackathon-Prototyp HelpingHands war ich im Backend, vor allem für die Optimierung.</p><p>Das Team entwickelt die Idee jetzt als enkeln weiter, dort arbeite ich gerade im Bereich IT-Sicherheit mit.</p><p class="tech">Python, FastAPI, Supabase, Vercel · <a href="https://enkeln.store/">enkeln.store</a></p></div></div>
+<div class="entry"><div><h3><a href="https://github.com/unposed/Desk-Robot">Desk-Robot</a> <span class="tag">läuft</span></h3><p>Kleiner Roboter für den Schreibtisch mit animierten Augen auf einem OLED-Display.</p><p>Ein Fotowiderstand misst das Licht, wird es dunkel, schläft er ein.</p><p>Motoren kommen als Nächstes.</p><p class="tech">ESP32, SH1107 OLED, U8g2, N20-Motoren, PlatformIO</p></div></div>
+<div class="entry"><div><h3><a href="https://github.com/unposed/FocusTycoon">Focus Tycoon</a> <span class="tag">fertig</span></h3><p>Ein Spiel, in dem man für erledigte Aufgaben Gold bekommt und damit eine Inselwelt ausbaut.</p><p>Große Aufgaben werden per KI in kleine Schritte zerlegt.</p><p class="tech">Python, pygame, Gemini API</p></div></div>
+<div class="entry"><div><h3>Elektronik-Lernzettel <span class="tag">Lernmaterial</span></h3><p>Eine PDF-Reihe zu Dioden, Kondensatoren, Spannungsteilern, Pull-up-Widerständen, Transistoren und Spannungsreglern.</p><p>Die Schaltungsskizzen zeichnet eine eigene kleine Symbol-Bibliothek in Python.</p><p class="tech">Python, ReportLab</p></div></div>
 <div class="entry"><div><h3>Overview und Familienkalender <span class="tag">für mich</span></h3><p>Ein eigenes Dashboard, das Kalender, Mails und Aufgaben auf einer Seite zusammenfasst, und eine Kalender-Web-App für meine Familie.</p></div></div>
-<div class="entry"><div><h3>Linux-Setup <span class="tag">für mich</span></h3><p>Debian mit Hyprland, komplett selbst eingerichtet und in Git versioniert. Den Stromverbrauch des Laptops habe ich von etwa 19,5 W auf 6 W gesenkt.</p></div></div>
+<div class="entry"><div><h3>Linux-Setup <span class="tag">für mich</span></h3><p>Debian mit Hyprland, komplett selbst eingerichtet und in Git versioniert.</p><p>Den Stromverbrauch des Laptops habe ich von etwa 19,5 W auf 6 W gesenkt.</p></div></div>
 </section>
 
 <section id="ki">
 <h2>KI</h2>
 <p class="note">ausprobieren, verstehen, damit bauen</p>
-<p>KI interessiert mich sehr, und ich nutze vor allem Claude für fast alles, was ich baue. Mich interessiert dabei nicht nur das Ergebnis, sondern auch, wie man die KI so anleitet, dass etwas Brauchbares herauskommt.</p>
-<div class="entry"><div><h3>Programmieren <span class="tag">Claude Code</span></h3><p>Den Hackathon haben wir mit Claude Code gewonnen. Auch meine Web-Apps, das Dashboard und mein Linux-Setup sind so entstanden.</p></div></div>
+<p>KI interessiert mich sehr, und ich nutze vor allem Claude für fast alles, was ich baue.</p><p>Mich interessiert dabei nicht nur das Ergebnis, sondern auch, wie man die KI so anleitet, dass etwas Brauchbares herauskommt.</p>
+<div class="entry"><div><h3>Programmieren <span class="tag">Claude Code</span></h3><p>Den Hackathon haben wir mit Claude Code gewonnen.</p><p>Auch meine Web-Apps, das Dashboard und mein Linux-Setup sind so entstanden.</p></div></div>
 <div class="entry"><div><h3>Mathe und Physik</h3><p>Herleitungen nachvollziehen, eigene Übungsklausuren mit Lösungen erstellen und Messdaten auswerten, wie bei der Ellipsometrie im Praktikum.</p></div></div>
 <div class="entry"><div><h3>Videos</h3><p>Eine eigene Pipeline, die aus einer Idee ein fertiges Erklärvideo macht: Skript, Animation, Sprachausgabe und Rendern auf meinem eigenen Rechner.</p></div></div>
 <div class="entry"><div><h3>Lernen</h3><p>Lernzettel, ein eigener LaTeX-Lernkurs und Aufgabenblätter für die Nachhilfe.</p></div></div>
@@ -122,7 +122,7 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section id="nachhilfe">
 <h2>Nachhilfe</h2>
 <p class="note">Mathe, Klasse 5 bis 10</p>
-<p>Ich gebe regelmäßig Mathe-Nachhilfe für mehrere Schüler, zum Beispiel zu Termen und Gleichungen, Wahrscheinlichkeit, Winkeln oder dem Satz des Pythagoras. Dafür erstelle ich eigene Aufgabensammlungen mit Stufen von leicht bis sehr schwer und am Ende eine Probeklausur. Für die Oberstufe schreibe ich mir eigene Übungsklausuren in LaTeX, mit Lösungsteil und Bewertungseinheiten.</p>
+<p>Ich gebe regelmäßig Mathe-Nachhilfe für mehrere Schüler, zum Beispiel zu Termen und Gleichungen, Wahrscheinlichkeit, Winkeln oder dem Satz des Pythagoras.</p><p>Dafür erstelle ich eigene Aufgabensammlungen mit Stufen von leicht bis sehr schwer und am Ende eine Probeklausur.</p><p>Für die Oberstufe schreibe ich mir eigene Übungsklausuren in LaTeX, mit Lösungsteil und Bewertungseinheiten.</p>
 </section>
 
 <section id="lernen">
