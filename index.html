@@ -9,10 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---paper:light-dark(#fbfaf4,#0e1a2c);--sheet:light-dark(#ffffff,#132238);--grid:light-dark(#cfdcea,#1d3150);--ink:light-dark(#1a1d22,#e4ebf5);
---blue:light-dark(#1f4fa8,#8fc4ff);--red:light-dark(#c0392b,#ff9b8a);--mute:light-dark(#5d6470,#9fb0c6);--rule:light-dark(#d6dee8,#243856)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--paper:#ffffff;--sheet:#ffffff;--grid:#e6ecf3;--ink:#1a1d22;--blue:#1f4fa8;--red:#c0392b;--mute:#5d6470;--rule:#dde3ea}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
 body{margin:0;color:var(--ink);font:17px/1.62 Literata,Georgia,serif;overflow-x:clip;background:var(--paper)}
@@ -27,7 +24,7 @@ aside nav{display:grid;margin-top:26px;border-top:2px solid var(--ink)}
 aside nav a{color:var(--ink);text-decoration:none;padding:9px 0;border-bottom:1px solid var(--rule);font-size:16px}
 aside nav a:hover{color:var(--blue)}
 .links{margin-top:22px;font-size:15px;display:grid;gap:4px}
-main{background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padding:clamp(22px,4vw,48px);box-shadow:0 1px 0 var(--rule),0 12px 30px -24px rgba(0,0,0,.35)}
+main{background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padding:clamp(22px,4vw,48px);box-shadow:0 10px 30px -22px rgba(20,40,80,.35)}
 main section{margin-bottom:48px}
 main section:last-of-type{margin-bottom:28px}
 .intro{font-size:19px;line-height:1.6;max-width:62ch}
@@ -62,7 +59,7 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <aside>
 <h1>Mathis</h1>
 <p class="sub">Q1, Leistungskurse Mathe und Physik, Abitur 2028. Aus NRW. Will Elektrotechnik und Informationstechnik studieren.</p>
-<nav><a href="#facharbeit">Facharbeit</a><a href="#hackathon">Hackathon</a><a href="#praktika">Praktika</a><a href="#projekte">Projekte</a><a href="#nachhilfe">Nachhilfe</a><a href="#lernen">Was ich lerne</a></nav>
+<nav><a href="#facharbeit">Facharbeit</a><a href="#hackathon">Hackathon</a><a href="#praktika">Praktika</a><a href="#projekte">Projekte</a><a href="#ki">KI</a><a href="#nachhilfe">Nachhilfe</a><a href="#lernen">Was ich lerne</a></nav>
 <div class="links"><a href="https://github.com/unposed">GitHub: unposed</a></div>
 </aside>
 
@@ -70,6 +67,7 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section class="intro">
 <p class="note">Hallo!</p>
 <p>Ich bin Mathis, gehe in die Q1 und habe Mathe und Physik als Leistungskurse. Am meisten Spaß machen mir Sachen, bei denen Physik und Programmieren zusammenkommen: ein Katapult für meine Facharbeit, ein kleiner Roboter mit ESP32 oder die Auswertung von Messdaten wie in meinem Praktikum am Forschungszentrum Jülich. Nebenbei gebe ich Mathe-Nachhilfe.</p>
+<p>Außerdem interessiere ich mich sehr für KI. Ich probiere viel mit Claude aus, vom Programmieren über Mathe bis zur Videoproduktion.</p>
 <p>Nach dem Abitur 2028 will ich Elektrotechnik studieren. Hier sammle ich, was ich bisher gemacht habe.</p>
 </section>
 
@@ -109,6 +107,16 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <div class="entry"><div><h3>Elektronik-Lernzettel <span class="tag">Lernmaterial</span></h3><p>Eine PDF-Reihe zu Dioden, Kondensatoren, Spannungsteilern, Pull-up-Widerständen, Transistoren und Spannungsreglern. Die Schaltungsskizzen zeichnet eine eigene kleine Symbol-Bibliothek in Python.</p><p class="tech">Python, ReportLab</p></div></div>
 <div class="entry"><div><h3>Overview und Familienkalender <span class="tag">für mich</span></h3><p>Ein eigenes Dashboard, das Kalender, Mails und Aufgaben auf einer Seite zusammenfasst, und eine Kalender-Web-App für meine Familie.</p></div></div>
 <div class="entry"><div><h3>Linux-Setup <span class="tag">für mich</span></h3><p>Debian mit Hyprland, komplett selbst eingerichtet und in Git versioniert. Den Stromverbrauch des Laptops habe ich von etwa 19,5 W auf 6 W gesenkt.</p></div></div>
+</section>
+
+<section id="ki">
+<h2>KI</h2>
+<p class="note">ausprobieren, verstehen, damit bauen</p>
+<p>KI interessiert mich sehr, und ich nutze vor allem Claude für fast alles, was ich baue. Mich interessiert dabei nicht nur das Ergebnis, sondern auch, wie man die KI so anleitet, dass etwas Brauchbares herauskommt.</p>
+<div class="entry"><div><h3>Programmieren <span class="tag">Claude Code</span></h3><p>Den Hackathon haben wir mit Claude Code gewonnen. Auch meine Web-Apps, das Dashboard und mein Linux-Setup sind so entstanden.</p></div></div>
+<div class="entry"><div><h3>Mathe und Physik</h3><p>Herleitungen nachvollziehen, eigene Übungsklausuren mit Lösungen erstellen und Messdaten auswerten, wie bei der Ellipsometrie im Praktikum.</p></div></div>
+<div class="entry"><div><h3>Videos</h3><p>Eine eigene Pipeline, die aus einer Idee ein fertiges Erklärvideo macht: Skript, Animation, Sprachausgabe und Rendern auf meinem eigenen Rechner.</p></div></div>
+<div class="entry"><div><h3>Lernen</h3><p>Lernzettel, ein eigener LaTeX-Lernkurs und Aufgabenblätter für die Nachhilfe.</p></div></div>
 </section>
 
 <section id="nachhilfe">
