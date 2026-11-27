@@ -15,8 +15,8 @@ html{scroll-padding-top:20px}
 body{margin:0;color:var(--ink);font:17.5px/1.72 Literata,Georgia,serif;overflow-x:clip;background:var(--paper)}
 body::before{content:"";position:fixed;inset:0;z-index:-1;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
 a{color:var(--blue);text-underline-offset:3px}
-.page{max-width:1100px;margin:0 auto;padding:48px 24px 72px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px}
-aside{position:fixed;top:48px;left:max(24px,calc((100vw - 1100px) / 2 + 24px));width:250px}
+.page{max-width:1320px;margin:0 auto;padding:48px 24px 72px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px}
+aside{position:fixed;top:48px;left:max(24px,calc((100vw - 1320px) / 2 + 24px));width:250px}
 main{grid-column:2}
 h1{font-size:44px;line-height:1;margin:0;color:var(--blue)}
 .sub{margin:10px 0 0;color:var(--mute);font-size:15.5px;line-height:1.5}
@@ -27,7 +27,7 @@ aside nav a:hover{color:var(--blue)}
 main{background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padding:clamp(22px,4vw,48px);box-shadow:0 8px 24px -18px rgba(0,0,0,.5)}
 main section{margin-bottom:48px}
 main section:last-of-type{margin-bottom:28px}
-.intro{font-size:19px;line-height:1.6;max-width:62ch}
+.intro{font-size:19px;line-height:1.6}
 h2{font-size:30px;line-height:1.1;margin:0 0 18px}
 h2::after{content:"";display:block;width:120px;height:2px;background:var(--blue);margin-top:8px}
 h3{font-size:19px;margin:0}
