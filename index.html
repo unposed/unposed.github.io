@@ -4,11 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mathis</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2325282c%27/%3E%3Cpath d=%27M8 24V8l8 10 8-10v16%27 fill=%27none%27 stroke=%27%23a8d8a0%27 stroke-width=%273.4%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
 <meta name="description" content="Mathis, Schüler mit Mathe- und Physik-LK aus NRW. Elektrotechnik, Embedded, Physik, Nachhilfe.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Kalam:wght@400;700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--paper:#1d1f22;--sheet:#25282c;--grid:#2a2d32;--ink:#d8d4cc;--blue:#a8d8a0;--red:#d6a090;--mute:#9b978f;--rule:#363a40}
 *{box-sizing:border-box;min-width:0}
@@ -20,7 +19,6 @@ a{color:var(--blue);text-underline-offset:3px}
 aside{position:fixed;top:48px;left:max(24px,calc((100vw - 1100px) / 2 + 24px));width:250px}
 main{grid-column:2}
 h1{font-size:44px;line-height:1;margin:0;color:var(--blue)}
-.hand{font-family:Kalam,cursive}
 .sub{margin:10px 0 0;color:var(--mute);font-size:15.5px;line-height:1.5}
 aside nav{display:grid;margin-top:26px;border-top:2px solid var(--ink)}
 aside nav a{color:var(--ink);text-decoration:none;padding:9px 0;border-bottom:1px solid var(--rule);font-size:16px}
@@ -30,17 +28,13 @@ main{background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padd
 main section{margin-bottom:48px}
 main section:last-of-type{margin-bottom:28px}
 .intro{font-size:19px;line-height:1.6;max-width:62ch}
-.intro .note{font-size:24px;margin:0 0 4px}
-h2{font-size:30px;line-height:1.1;margin:0 0 6px}
-h2+.note{margin-bottom:18px}
-.note{font-family:Kalam,cursive;color:var(--blue);font-size:18px;line-height:1.3}
-.uline{display:block;width:150px;height:10px;margin:2px 0 18px;color:var(--blue)}
+h2{font-size:30px;line-height:1.1;margin:0 0 18px}
 h3{font-size:19px;margin:0}
 .entry{padding:16px 0;border-top:1px solid var(--rule)}
 .entry:last-child{border-bottom:1px solid var(--rule)}
-.tag{font-family:Kalam,cursive;font-weight:400;color:var(--blue);font-size:17px;margin-left:6px;white-space:nowrap}
 .entry p{margin:6px 0 0}
 .tech{color:var(--mute);font-size:15px}
+.entry p.meta{margin:2px 0 0;color:var(--mute);font-size:15px}
 .eq{font-size:22px;font-style:italic;margin:14px 0;white-space:nowrap;overflow-x:auto}
 .eq b{font-weight:600;color:var(--blue)}
 figure{margin:18px 0 8px;padding:14px 14px 10px;border:1px solid var(--rule);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
@@ -53,9 +47,6 @@ figure{margin:18px 0 8px;padding:14px 14px 10px;border:1px solid var(--rule);bac
 .bpwrap .z{font-size:11px;text-anchor:middle}.bpwrap .s{font-size:11px;text-anchor:middle}.bpwrap .l{font-size:16px;font-style:italic;text-anchor:middle}
 .bpwrap .b{font-size:13px;text-anchor:middle}.bpwrap .t{font-size:13px}.bpwrap .th{font-size:13px;font-weight:700}.bpwrap .ttl{font-size:17px;font-weight:700}
 figcaption{font-size:15px;color:var(--mute);margin-top:6px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:6px 28px}
-.cols ul{margin:6px 0 0;padding-left:18px}
-.cols li{margin:3px 0}
 footer{font-size:15px;color:var(--mute)}
 a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 @media(max-width:820px){.page{grid-template-columns:1fr;gap:28px;padding-top:32px}aside{position:static;width:auto}main{grid-column:1}aside nav{grid-template-columns:repeat(3,auto);gap:0 14px;border-top:0}aside nav a{border:0;padding:6px 0}}
@@ -67,20 +58,18 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <aside>
 <h1>Mathis</h1>
 <p class="sub">Q1, Leistungskurse Mathe und Physik, Abitur 2028, aus NRW. Ziel: Studium der Elektrotechnik und Informationstechnik.</p>
-<nav><a href="#facharbeit">Facharbeit</a><a href="#hackathon">Hackathon</a><a href="#praktika">Praktika</a><a href="#projekte">Projekte</a><a href="#ki">KI</a><a href="#nachhilfe">Nachhilfe</a><a href="#lernen">Was ich lerne</a></nav>
+<nav><a href="#facharbeit">Facharbeit</a><a href="#hackathon">Hackathon</a><a href="#praktika">Praktika</a><a href="#projekte">Projekte</a><a href="#ki">KI</a><a href="#nachhilfe">Nachhilfe</a><a href="#lernen">Was ich kann</a></nav>
 <div class="links"><a href="https://github.com/unposed">GitHub: unposed</a></div>
 </aside>
 
 <main>
 <section class="intro">
-<p class="note">Hallo!</p>
-<p>Ich bin Mathis, gehe in die Q1 und habe Mathe und Physik als Leistungskurse. Am meisten Spaß machen mir Sachen, bei denen Physik und Programmieren zusammenkommen: ein Katapult für meine Facharbeit, ein kleiner Roboter mit ESP32 oder die Auswertung von Messdaten wie in meinem Praktikum am Forschungszentrum Jülich. Nebenbei gebe ich Mathe-Nachhilfe und probiere viel mit KI aus, vom Programmieren über Mathe bis zur Videoproduktion.</p>
+<p>Ich bin Mathis, gehe in die Q1 und habe Mathe und Physik als Leistungskurse. Am meisten Spaß machen mir Sachen, bei denen Physik und Programmieren zusammenkommen: ein Katapult für meine Facharbeit, ein kleiner Roboter mit ESP32 oder die Auswertung von Messdaten wie in meinem Praktikum am Forschungszentrum Jülich. Nebenbei gebe ich Mathe-Nachhilfe und probiere viel mit KI aus, zum Beispiel beim Programmieren, in Mathe oder bei Videos.</p>
 <p>Nach dem Abitur 2028 will ich Elektrotechnik studieren. Hier sammle ich, was ich bisher gemacht habe.</p>
 </section>
 
 <section id="facharbeit">
 <h2>Facharbeit: elektromagnetisches Katapult</h2>
-<svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 6 C30 2,55 9,80 5 S130 3,148 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
 <p>Für meine Facharbeit in Physik baue ich ein Katapult, bei dem Spulen einen Schlitten mit Magnet beschleunigen.</p><p>Meine Forschungsfrage: Wie stark sinkt die Endgeschwindigkeit bei steigender Schlittenmasse, wenn die Spulen nach festen Zeiten statt per Hall-Sensor geschaltet werden? Und lässt sich dieser Verlust mit einem physikalischen Modell vorhersagen?</p>
 <p>Gesteuert wird das Katapult mit einem Arduino Mega, gemessen wird mit Hall-Sensoren und meinem Oszilloskop. Die Arbeit selbst schreibe ich in LaTeX.</p>
 <p class="eq">E = ½ m v² &nbsp;⇒&nbsp; <b>v = √(2E / m)</b></p>
@@ -92,52 +81,45 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 
 <section id="hackathon">
 <h2>Hackathon</h2>
-<p class="note">2× gewonnen</p>
-<div class="entry"><div><h3>DigiCollab NRW <span class="tag">1. Platz</span></h3><p>Mit unserem Team haben wir den Prototyp HelpingHands gebaut (siehe Projekte).</p><p>Der Sieg brachte uns in die internationale Endrunde.</p></div></div>
-<div class="entry"><div><h3>Internationale Endrunde, Balıkesir (Türkei) <span class="tag">1. Platz</span></h3><p>Nach zwei Tagen Hackathon und einem Pitch vor der Jury haben wir auch hier gewonnen.</p></div></div>
+<p>Mit meinem Team habe ich zweimal gewonnen.</p>
+<div class="entry"><div><h3>DigiCollab NRW</h3><p class="meta">1. Platz</p><p>Wir haben den Prototyp HelpingHands gebaut (siehe Projekte).</p><p>Mit dem Sieg kamen wir in die internationale Endrunde.</p></div></div>
+<div class="entry"><div><h3>Internationale Endrunde, Balıkesir (Türkei)</h3><p class="meta">1. Platz</p><p>Der Hackathon ging zwei Tage. Am Ende haben wir vor der Jury gepitcht und auch hier gewonnen.</p></div></div>
 </section>
 
 <section id="praktika">
 <h2>Praktika</h2>
-<svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 5 C35 8,60 2,90 6 S135 7,148 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-<div class="entry"><div><h3>DLR, Materialphysik <span class="tag">2 Wochen</span></h3><p>Ich habe eigene Dichtemessungen durchgeführt und Doktoranden bei der Analyse von Legierungen geholfen.</p></div></div>
-<div class="entry"><div><h3>Forschungszentrum Jülich, IFN-1 (Plasmaphysik) <span class="tag">3 Wochen</span></h3><p>Ich habe Ellipsometrie-Messungen mit Python und Jupyter ausgewertet und dabei die optischen Konstanten n und k von TZM-Proben mit und ohne Bor-Beschichtung bestimmt. Außerdem habe ich den vorhandenen Auswertungscode verbessert.</p><p>Nebenbei habe ich Onepager zu Themen wie Tokamak, GDOES und Photomultipliern geschrieben.</p></div></div>
-<div class="entry"><div><h3>Rheinmetall Protection Systems, Lohmar <span class="tag">März 2027</span></h3><p>Praktikum in der Qualitätssicherung, bereits zugesagt.</p></div></div>
+<div class="entry"><div><h3>DLR, Materialphysik</h3><p class="meta">2 Wochen</p><p>Ich habe eigene Dichtemessungen durchgeführt und Doktoranden bei der Analyse von Legierungen geholfen.</p></div></div>
+<div class="entry"><div><h3>Forschungszentrum Jülich, IFN-1 (Plasmaphysik)</h3><p class="meta">3 Wochen</p><p>Ich habe Ellipsometrie-Messungen mit Python und Jupyter ausgewertet. Dabei habe ich die optischen Konstanten n und k von TZM-Proben mit und ohne Bor-Beschichtung bestimmt.</p><p>Außerdem habe ich den vorhandenen Auswertungscode verbessert.</p><p>Nebenbei habe ich Onepager zu Themen wie Tokamak, GDOES und Photomultipliern geschrieben.</p></div></div>
+<div class="entry"><div><h3>Rheinmetall Protection Systems, Lohmar</h3><p class="meta">März 2027</p><p>Ein Praktikum in der Qualitätssicherung. Die Zusage habe ich schon.</p></div></div>
 </section>
 
 <section id="projekte">
 <h2>Projekte</h2>
-<svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 6 C25 3,60 8,95 4 S128 6,148 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-<div class="entry"><div><h3>HelpingHands und <a href="https://enkeln.store/">enkeln</a> <span class="tag">Hackathon</span></h3><p>Eine Plattform, über die ältere Menschen Hilfe im Alltag bestellen, zum Beispiel beim Einkaufen oder im Garten, und Leute aus der Nachbarschaft den Auftrag übernehmen.</p><p>Beim Hackathon-Prototyp HelpingHands war ich im Backend, vor allem für die Optimierung.</p><p>Das Team entwickelt die Idee jetzt als enkeln weiter. Dort arbeite ich gerade im Bereich IT-Sicherheit mit.</p><p class="tech">Python, FastAPI, Supabase, Vercel · <a href="https://enkeln.store/">enkeln.store</a></p></div></div>
-<div class="entry"><div><h3><a href="https://github.com/unposed/Desk-Robot">Desk-Robot</a> <span class="tag">läuft</span></h3><p>Ein kleiner Roboter für den Schreibtisch mit animierten Augen auf einem OLED-Display.</p><p>Ein Fotowiderstand misst das Licht. Wird es dunkel, schläft er ein.</p><p>Als Nächstes kommen Motoren dazu.</p><p class="tech">ESP32, SH1107 OLED, U8g2, N20-Motoren, PlatformIO</p></div></div>
-<div class="entry"><div><h3><a href="https://github.com/unposed/FocusTycoon">Focus Tycoon</a> <span class="tag">fertig</span></h3><p>Ein Spiel, in dem man für erledigte Aufgaben Gold bekommt und damit eine Inselwelt ausbaut.</p><p>Große Aufgaben werden per KI in kleine Schritte zerlegt.</p><p class="tech">Python, pygame, Gemini API</p></div></div>
-<div class="entry"><div><h3>Elektronik-Lernzettel <span class="tag">Lernmaterial</span></h3><p>Eine PDF-Reihe zu Dioden, Kondensatoren, Spannungsteilern, Pull-up-Widerständen, Transistoren und Spannungsreglern.</p><p>Die Schaltungsskizzen zeichnet eine eigene kleine Symbol-Bibliothek in Python.</p><p class="tech">Python, ReportLab</p></div></div>
-<div class="entry"><div><h3>Overview und Familienkalender <span class="tag">für mich</span></h3><p>Ein eigenes Dashboard, das Kalender, Mails und Aufgaben auf einer Seite zusammenfasst, und eine Kalender-Web-App für meine Familie.</p></div></div>
-<div class="entry"><div><h3>Linux-Setup <span class="tag">für mich</span></h3><p>Debian mit Hyprland, komplett selbst eingerichtet und in Git versioniert.</p><p>Den Stromverbrauch meines Laptops habe ich dabei von etwa 19,5 W auf 6 W gesenkt.</p></div></div>
+<div class="entry"><div><h3>HelpingHands und <a href="https://enkeln.store/">enkeln</a></h3><p>Eine Plattform, über die ältere Menschen Hilfe im Alltag bestellen, zum Beispiel beim Einkaufen oder im Garten, und Leute aus der Nachbarschaft den Auftrag übernehmen.</p><p>Beim Hackathon-Prototyp HelpingHands habe ich im Backend gearbeitet, vor allem an der Optimierung.</p><p>Jetzt entwickeln wir die Idee als enkeln weiter. Dort helfe ich gerade bei der IT-Sicherheit.</p><p class="tech">Python, FastAPI, Supabase, Vercel · <a href="https://enkeln.store/">enkeln.store</a></p></div></div>
+<div class="entry"><div><h3><a href="https://github.com/unposed/Desk-Robot">Desk-Robot</a></h3><p>Ein kleiner Roboter für den Schreibtisch mit animierten Augen auf einem OLED-Display.</p><p>Ein Fotowiderstand misst das Licht. Wird es dunkel, schläft er ein.</p><p>Als Nächstes kommen Motoren dazu.</p><p class="tech">ESP32, SH1107 OLED, U8g2, N20-Motoren, PlatformIO</p></div></div>
+<div class="entry"><div><h3><a href="https://github.com/unposed/FocusTycoon">Focus Tycoon</a></h3><p>Ein Spiel, in dem man für erledigte Aufgaben Gold bekommt und damit eine Inselwelt ausbaut.</p><p>Große Aufgaben werden per KI in kleine Schritte zerlegt.</p><p class="tech">Python, pygame, Gemini API</p></div></div>
+<div class="entry"><div><h3>Elektronik-Lernzettel</h3><p>Eine PDF-Reihe zu Dioden, Kondensatoren, Spannungsteilern, Pull-up-Widerständen, Transistoren und Spannungsreglern.</p><p>Die Schaltungsskizzen zeichne ich mit einer kleinen Symbol-Bibliothek, die ich dafür in Python geschrieben habe.</p><p class="tech">Python, ReportLab</p></div></div>
+<div class="entry"><div><h3>Overview und Familienkalender</h3><p>Overview ist mein eigenes Dashboard. Es zeigt Kalender, Mails und Aufgaben auf einer Seite.</p><p>Dazu kommt eine Kalender-Web-App für meine Familie.</p></div></div>
+<div class="entry"><div><h3>Linux-Setup</h3><p>Auf meinem Laptop läuft Debian mit Hyprland. Alles habe ich selbst eingerichtet und die Konfiguration in Git gespeichert.</p><p>Den Stromverbrauch meines Laptops habe ich dabei von etwa 19,5 W auf 6 W gesenkt.</p></div></div>
 </section>
 
 <section id="ki">
 <h2>KI</h2>
-<p class="note">ausprobieren und verstehen</p>
-<p>KI interessiert mich sehr. Ich spiele sehr gerne mit Konzepten herum und beschäftige mich damit, wie sie funktioniert.</p>
-<div class="entry"><div><h3>Programmieren <span class="tag">Claude Code</span></h3><p>Beim Hackathon, bei meinen Web-Apps, dem Dashboard und meinem Linux-Setup hat mir KI teilweise geholfen, vor allem Claude Code.</p></div></div>
-<div class="entry"><div><h3>Mathe und Physik</h3><p>Ich lasse mir Herleitungen erklären, erstelle eigene Übungsklausuren mit Lösungen und werte Messdaten aus, wie bei der Ellipsometrie im Praktikum.</p></div></div>
+<p>KI interessiert mich sehr. Ich probiere gern viel damit aus und will verstehen, wie sie funktioniert.</p>
+<div class="entry"><div><h3>Programmieren</h3><p>Beim Hackathon, bei meinen Web-Apps, beim Dashboard und bei meinem Linux-Setup hat mir KI teilweise geholfen. Meistens habe ich dafür Claude Code benutzt.</p></div></div>
+<div class="entry"><div><h3>Mathe und Physik</h3><p>Ich lasse mir Herleitungen erklären und erstelle eigene Übungsklausuren mit Lösungen.</p><p>Außerdem werte ich damit Messdaten aus, wie bei der Ellipsometrie im Praktikum.</p></div></div>
 </section>
 
 <section id="nachhilfe">
 <h2>Nachhilfe</h2>
-<p class="note">Mathe, Klasse 5 bis 10</p>
-<p>Ich gebe regelmäßig Mathe-Nachhilfe für mehrere Schüler, zum Beispiel zu Termen und Gleichungen, Wahrscheinlichkeit, Winkeln oder dem Satz des Pythagoras.</p><p>Dafür erstelle ich eigene Aufgabensammlungen in Stufen von leicht bis sehr schwer, jeweils mit einer Probeklausur am Ende.</p><p>Für die Oberstufe schreibe ich mir eigene Übungsklausuren in LaTeX, mit Lösungsteil und Bewertungseinheiten.</p>
+<p>Ich gebe regelmäßig Mathe-Nachhilfe für mehrere Schüler aus den Klassen 5 bis 10. Dabei geht es zum Beispiel um Terme und Gleichungen, Wahrscheinlichkeit, Winkel oder den Satz des Pythagoras.</p><p>Dafür erstelle ich eigene Aufgabensammlungen von leicht bis sehr schwer, jeweils mit einer Probeklausur am Ende.</p><p>Für die Oberstufe schreibe ich mir eigene Übungsklausuren in LaTeX, mit Lösungsteil und Bewertungseinheiten.</p>
 </section>
 
 <section id="lernen">
-<h2>Was ich gerade lerne</h2>
-<svg class="uline" viewBox="0 0 150 10" aria-hidden="true"><path d="M2 5 C40 2,70 9,100 5 S138 3,148 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-<div class="cols">
-<div><h3>Gerade dran</h3><ul><li>Mathe und Physik über den Schulstoff hinaus</li><li>LaTeX, mit einem eigenen kleinen Lernkurs, für die Facharbeit und später die Bachelorarbeit</li></ul></div>
-<div><h3>Kann ich</h3><ul><li>Python, Java, etwas C++</li><li>Elektronik-Grundlagen (Udemy-Kurs abgeschlossen)</li><li>Arduino, ESP32, PlatformIO</li><li>Linux, Git und GitHub</li><li>Oszilloskop, Labornetzteil, Multimeter, Lötstation</li></ul></div>
-<div><h3>Als Nächstes</h3><ul><li>Ethical Hacking</li><li>Platinen entwerfen mit KiCad</li><li>CAD mit Fusion 360</li><li>einen Roboterarm bauen</li></ul></div>
-</div>
+<h2>Was ich kann und lerne</h2>
+<p>Gerade lerne ich Mathe und Physik über den Schulstoff hinaus. Außerdem bringe ich mir mit einem eigenen kleinen Kurs LaTeX bei. Das brauche ich für die Facharbeit und später für die Bachelorarbeit.</p>
+<p>Programmieren kann ich in Python und Java, dazu etwas C++. Die Grundlagen der Elektronik habe ich mit einem Udemy-Kurs gelernt, den ich abgeschlossen habe. Ich arbeite mit Arduino, ESP32 und PlatformIO, mit Linux, Git und GitHub. Mit Oszilloskop, Labornetzteil, Multimeter und Lötstation kann ich umgehen.</p>
+<p>Als Nächstes will ich mich mit Ethical Hacking beschäftigen, Platinen mit KiCad entwerfen, CAD mit Fusion 360 lernen und einen Roboterarm bauen.</p>
 </section>
 
 <footer>Stand: November 2026</footer>
@@ -156,7 +138,7 @@ const draw=()=>{
  g+=`<text x="${L+w}" y="${H-2}" text-anchor="end" font-size="15">m in g</text><text x="${L+8}" y="${T+12}" font-size="15">v in m/s</text>`;
  const c=(E,col,lab)=>{let d='';for(let i=0;i<=100;i++){const m=.02+i/100*.18;d+=(i?' L':'M')+mx(m).toFixed(1)+' '+vy(Math.sqrt(2*E/m)).toFixed(1)}return `<path d="${d}" fill="none" stroke="${col}" stroke-width="2.2" stroke-linecap="round"/>`+(W>360?`<text x="${L+w-2}" y="${vy(Math.sqrt(2*E/.2))-9}" text-anchor="end" font-size="16" fill="${col}">${lab}</text>`:'')};
  s.innerHTML=g+c(1.2,'var(--blue)','E = 1,2 J')+c(.5,'var(--red)','E = 0,5 J');
- for(const t of s.querySelectorAll('text')){t.setAttribute('font-family','Kalam, cursive');if(!t.getAttribute('fill'))t.setAttribute('fill','var(--ink)')}
+ for(const t of s.querySelectorAll('text')){t.setAttribute('font-family','Literata, Georgia, serif');if(!t.getAttribute('fill'))t.setAttribute('fill','var(--ink)')}
 };
 const ro=new ResizeObserver(draw);ro.observe(s);
 }
