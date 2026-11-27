@@ -11,7 +11,7 @@
 <style>
 /* VOICE: sachlich, selbstbewusst, wie ein gutes technisches Datenblatt
    IDEA: der Bildschirm eines Oszilloskops, auf dem die eigene Arbeit als Signal läuft
-   PICTURE: Oszilloskop-Raster mit zwei Kanälen (Rechteck vom Arduino, gedämpfte Schwingung)
+   PICTURE: Ablauf Sensor, Mikrocontroller, Reaktion mit Symbolen
    COLOUR and TYPE: weiß/tiefes Graphit, Kanal 1 Elektrisch-Blau, Kanal 2 Kupfer; Archivo + IBM Plex Sans
    LAYOUT: Name groß über dem Schirm, darunter Erfolge, Praktika, Projekte, Kenntnisse, Kontakt */
 :root{color-scheme:light dark;
@@ -65,6 +65,18 @@ footer{padding:40px max(5vw,16px) 56px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
 .btn:focus-visible,nav a:focus-visible,a:focus-visible{outline:3px solid var(--ch1);outline-offset:3px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr) 56px minmax(0,1fr);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px)}
+.step{display:grid;justify-items:center;text-align:center;gap:6px;padding:8px}
+.step svg{width:clamp(56px,7vw,80px);height:auto;color:var(--ch2)}
+.step.main svg{color:var(--ch1)}
+.step b{font-family:Archivo;font-size:clamp(17px,1.8vw,21px);line-height:1.2}
+.step span{font-size:15px;color:var(--mute)}
+.arrow{position:relative;height:3px;background:var(--line);border-radius:2px}
+.arrow::after{content:"";position:absolute;right:-2px;top:-6px;border:7px solid transparent;border-left:10px solid var(--line);border-right:0}
+.arrow i{position:absolute;top:-3px;left:0;width:9px;height:9px;border-radius:50%;background:var(--ch1);animation:pulse 1.8s linear infinite}
+@keyframes pulse{from{left:0}to{left:calc(100% - 9px)}}
+@media(max-width:700px){.flow{grid-template-columns:1fr;justify-items:center}.arrow{width:3px;height:36px}.arrow::after{right:-6px;top:auto;bottom:-4px;border:7px solid transparent;border-top:10px solid var(--line);border-bottom:0}.arrow i{left:-3px;animation-name:pulsev}@keyframes pulsev{from{top:0}to{top:calc(100% - 9px)}}}
+@media(prefers-reduced-motion:reduce){.arrow i{animation:none}}
 .trace{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 2.4s ease-out .2s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 @media(prefers-reduced-motion:reduce){.trace{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
@@ -80,9 +92,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline}
 <p class="lead">Schüler der Oberstufe aus NRW. Ich baue Dinge, die Strom in Verhalten verwandeln: Mikrocontroller, Sensoren, Motoren und den Code dazwischen. Ziel: Studium Elektrotechnik und Informationstechnik.</p>
 <div class="tags"><span>Embedded Systems</span><span>Elektrotechnik</span><span>Python &amp; Messdaten</span><span>Linux</span></div>
 </div>
-<div class="scope" aria-label="Oszilloskop-Darstellung mit zwei Signalen">
-<div class="fig"><svg id="scope" role="img" aria-label="Kanal 1 zeigt ein Rechtecksignal, Kanal 2 eine gedämpfte Schwingung"></svg></div>
-<div class="readout"><span><i>CH1</i> 5 V/div · Rechteck 1 kHz</span><span><em>CH2</em> 2 V/div · gedämpfte Schwingung</span><span>200 µs/div</span></div>
+<div class="flow" aria-label="So funktionieren meine Elektronik-Projekte: Sensor misst, Mikrocontroller entscheidet, Motor und Display reagieren">
+<div class="step"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="26" r="13" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 44h12M27 50h10M32 4v5M10 26H5M59 26h-5M16 10l4 4M48 10l-4 4" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><b>1. Sensor misst</b><span>zum Beispiel Licht, Abstand oder ein Magnetfeld</span></div>
+<div class="arrow" aria-hidden="true"><i></i></div>
+<div class="step main"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="16" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><rect x="25" y="25" width="14" height="14" rx="2" fill="currentColor"/><path d="M24 16V8M32 16V8M40 16V8M24 56v-8M32 56v-8M40 56v-8M16 24H8M16 32H8M16 40H8M56 24h-8M56 32h-8M56 40h-8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><b>2. Mikrocontroller entscheidet</b><span>ESP32 oder Arduino mit meinem Code</span></div>
+<div class="arrow" aria-hidden="true"><i></i></div>
+<div class="step"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="14" width="34" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><rect x="13" y="22" width="7" height="10" rx="2" fill="currentColor"/><rect x="26" y="22" width="7" height="10" rx="2" fill="currentColor"/><circle cx="48" cy="44" r="10" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="48" cy="44" r="3" fill="currentColor"/><path d="M48 30v4" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><b>3. Motor und Display reagieren</b><span>der Roboter bewegt sich oder zeigt Augen</span></div>
 </div>
 </div></header>
 
@@ -132,24 +147,5 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline}
 <span class="meta">Stand: November 2026</span>
 </div></footer>
 
-<script>
-{
-const s=document.getElementById('scope');
-const draw=()=>{
- const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
- let g='';
- for(let i=1;i<10;i++){const x=W*i/10;g+=`<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="#1d2833" stroke-width="${i===5?1.5:1}"/>`}
- for(let j=1;j<8;j++){const y=H*j/8;g+=`<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="#1d2833" stroke-width="${j===4?1.5:1}"/>`}
- const hi=H*.16,lo=H*.36,per=W/5;let p=`M0 ${lo}`;
- for(let k=0;k<5;k++){const a=k*per;p+=` L${a} ${lo} L${a} ${hi} L${a+per/2} ${hi} L${a+per/2} ${lo}`}
- p+=` L${W} ${lo}`;
- let q='';const mid=H*.7,amp=H*.2,n=Math.max(200,Math.round(W));
- for(let i=0;i<=n;i++){const t=i/n,x=t*W;const ph=(t*5)%1;const y=mid-amp*Math.exp(-ph*4.2)*Math.cos(ph*2*Math.PI*3.2);q+=(i?' L':'M')+x.toFixed(1)+' '+y.toFixed(1)}
- s.innerHTML=g+`<path class="trace" d="${p}" fill="none" stroke="#5b8cff" stroke-width="2.2" stroke-linejoin="round"/><path class="trace" d="${q}" fill="none" stroke="#e08a52" stroke-width="2.2"/>`+(W>420?`<text x="8" y="${hi-8}" fill="#5b8cff" font-size="13" font-family="IBM Plex Mono,monospace">1</text><text x="8" y="${mid-amp-8}" fill="#e08a52" font-size="13" font-family="IBM Plex Mono,monospace">2</text>`:'');
- for(const t of s.querySelectorAll('.trace')){t.style.setProperty('--len',Math.ceil(t.getTotalLength()))}
-};
-const ro=new ResizeObserver(draw);ro.observe(s);
-}
-</script>
 </body>
 </html>
