@@ -10,13 +10,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---paper:light-dark(#f3f5f8,#121519);--sheet:light-dark(#ffffff,#1a1e23);--grid:light-dark(#e4e9f0,#1e242b);--ink:light-dark(#1a1d22,#e6e8ea);
---blue:light-dark(#1f3f99,#9db6ff);--red:light-dark(#c0392b,#ff8a7a);--mute:light-dark(#5d6470,#9aa2ad);--rule:light-dark(#cfd6e0,#323a44)}
+--paper:light-dark(#fbfaf4,#0e1a2c);--sheet:light-dark(#ffffff,#132238);--grid:light-dark(#cfdcea,#1d3150);--ink:light-dark(#1a1d22,#e4ebf5);
+--blue:light-dark(#1f4fa8,#8fc4ff);--red:light-dark(#c0392b,#ff9b8a);--mute:light-dark(#5d6470,#9fb0c6);--rule:light-dark(#d6dee8,#243856)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
-body{margin:0;color:var(--ink);font:17px/1.62 Literata,Georgia,serif;overflow-x:clip;
-background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
+body{margin:0;color:var(--ink);font:17px/1.62 Literata,Georgia,serif;overflow-x:clip;background:var(--paper)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
 a{color:var(--blue);text-underline-offset:3px}
 .page{max-width:1100px;margin:0 auto;padding:48px 24px 72px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px}
 aside{position:sticky;top:40px;align-self:start}
