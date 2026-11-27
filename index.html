@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathis · Portfolio</title>
+<meta name="description" content="Mathis (unposed): Schüler aus NRW mit Schwerpunkt Elektrotechnik, Embedded Systems und Linux. Projekte, Praktika und Hackathon-Erfolge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sachlich, selbstbewusst, wie ein gutes technisches Datenblatt
+   IDEA: der Bildschirm eines Oszilloskops, auf dem die eigene Arbeit als Signal läuft
+   PICTURE: Oszilloskop-Raster mit zwei Kanälen (Rechteck vom Arduino, gedämpfte Schwingung)
+   COLOUR and TYPE: weiß/tiefes Graphit, Kanal 1 Elektrisch-Blau, Kanal 2 Kupfer; Archivo + IBM Plex Sans
+   LAYOUT: Name groß über dem Schirm, darunter Erfolge, Praktika, Projekte, Kenntnisse, Kontakt */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1115);--ink:light-dark(#11151a,#eef1f4);--mute:light-dark(#55606c,#9aa6b2);
+--line:light-dark(#e3e7eb,#232a32);--card:light-dark(#f5f7f9,#151a20);
+--ch1:light-dark(#1f5fff,#5b8cff);--ch2:light-dark(#b8622f,#e08a52);
+--scr:#0b0f14;--grid:#1d2833}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ch1)}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,7vw,76px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;margin-bottom:24px}
+h3{font-size:20px;font-weight:700;line-height:1.25}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,5vw,80px) max(5vw,16px)}
+.band+.band{border-top:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding:10px max(5vw,16px)}
+nav b{font-family:Archivo;font-weight:800;margin-right:auto;font-size:18px}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 2px}
+nav a:hover{color:var(--ch1)}
+.hero{display:grid;gap:28px}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--mute);max-width:46ch;margin:16px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
+.scope{background:var(--scr);border-radius:16px;padding:14px;box-shadow:0 18px 40px -20px rgba(0,0,0,.5)}
+.fig{position:relative;height:clamp(220px,30vw,340px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.readout{display:flex;flex-wrap:wrap;gap:6px 22px;font:500 13px "IBM Plex Mono",monospace;color:#9fb0c0;padding:10px 4px 0}
+.readout i{font-style:normal;color:#5b8cff}.readout em{font-style:normal;color:#e08a52}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{margin:10px 0 0;color:var(--mute)}
+.big{font-family:Archivo;font-weight:800;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--ch1)}
+.meta{font-size:14px;color:var(--mute);margin-top:6px}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.tl li:last-child{border-bottom:1px solid var(--line)}
+.tl time{font-weight:600;white-space:nowrap}
+.tl p{margin:6px 0 0;color:var(--mute)}
+.status{display:inline-block;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;margin-left:8px;vertical-align:2px;background:color-mix(in srgb,var(--ch2) 16%,transparent);color:var(--ch2)}
+.status.ok{background:color-mix(in srgb,var(--ch1) 14%,transparent);color:var(--ch1)}
+.card .links{margin-top:14px;font-size:15px;font-weight:600}
+.skills{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.skills h3{font-size:16px;margin-bottom:8px}
+.skills p{margin:0;color:var(--mute)}
+footer{padding:40px max(5vw,16px) 56px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+.btn:focus-visible,nav a:focus-visible,a:focus-visible{outline:3px solid var(--ch1);outline-offset:3px}
+.trace{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 2.4s ease-out .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.trace{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+@media(max-width:600px){.tl li{grid-template-columns:1fr;gap:4px}nav a{font-size:14px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>unposed</b><a href="#erfolge">Erfolge</a><a href="#praktika">Praktika</a><a href="#projekte">Projekte</a><a href="#kenntnisse">Kenntnisse</a><a href="#kontakt">Kontakt</a></div></nav>
+
+<header class="band"><div class="wrap hero">
+<div>
+<h1>Mathis</h1>
+<p class="lead">Schüler der Oberstufe aus NRW. Ich baue Dinge, die Strom in Verhalten verwandeln: Mikrocontroller, Sensoren, Motoren und den Code dazwischen. Ziel: Studium Elektrotechnik und Informationstechnik.</p>
+<div class="tags"><span>Embedded Systems</span><span>Elektrotechnik</span><span>Python &amp; Messdaten</span><span>Linux</span></div>
+</div>
+<div class="scope" aria-label="Oszilloskop-Darstellung mit zwei Signalen">
+<div class="fig"><svg id="scope" role="img" aria-label="Kanal 1 zeigt ein Rechtecksignal, Kanal 2 eine gedämpfte Schwingung"></svg></div>
+<div class="readout"><span><i>CH1</i> 5 V/div · Rechteck 1 kHz</span><span><em>CH2</em> 2 V/div · gedämpfte Schwingung</span><span>200 µs/div</span></div>
+</div>
+</div></header>
+
+<section class="band" id="erfolge"><div class="wrap">
+<h2>Erfolge</h2>
+<div class="grid">
+<div class="card"><div class="big">1. Platz</div><h3 style="margin-top:12px">Hackathon Digicollab NRW</h3><p>Mit einem Team eine Softwarelösung in kurzer Zeit entwickelt, unter anderem mit Claude Code. Der Sieg brachte den Einzug in die internationale Endrunde.</p></div>
+<div class="card"><div class="big">1. Platz</div><h3 style="margin-top:12px">Endrunde in der Türkei</h3><p>Auch die internationale Endrunde des Hackathons in der Türkei gewonnen.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="praktika"><div class="wrap">
+<h2>Praktika</h2>
+<ol class="tl">
+<li><time>März 2027</time><div><h3>Rheinmetall Protection Systems, Lohmar <span class="status">zugesagt</span></h3><p>Schülerpraktikum in der Qualitätssicherung.</p></div></li>
+<li><time>abgeschlossen</time><div><h3>Forschungszentrum Jülich, IFN-1 Plasmaphysik</h3><p>Auswertung von Messdaten mit Python und Jupyter, unter anderem Ellipsometrie: Bestimmung der optischen Konstanten n und k von Bor-Schichten auf TZM-Substraten.</p></div></li>
+<li><time>abgeschlossen</time><div><h3>Deutsches Zentrum für Luft- und Raumfahrt (DLR), Materialphysik</h3><p>Forschungspraktikum im Bereich Materialphysik.</p></div></li>
+</ol>
+</div></section>
+
+<section class="band" id="projekte"><div class="wrap">
+<h2>Projekte</h2>
+<div class="grid">
+<div class="card"><h3>Elektromagnetisches Katapult <span class="status">in Arbeit</span></h3><p>Facharbeit in Physik: Spulen beschleunigen einen Schlitten mit Magnet. Untersucht wird, wie stark die Endgeschwindigkeit bei steigender Masse sinkt, wenn die Spulen nach festen Zeiten statt per Hall-Sensor schalten, und ob ein physikalisches Modell diesen Verlust vorhersagt.</p><p class="meta">Arduino Mega · Hall-Sensoren · Oszilloskop · Python</p></div>
+<div class="card"><h3>Desk-Robot</h3><p>Ein kleiner Schreibtisch-Roboter mit animierten Augen auf einem OLED-Display. Ein Fotowiderstand misst das Umgebungslicht und schickt den Roboter schlafen, wenn es dunkel wird.</p><p class="meta">ESP32 · SH1107 OLED · U8g2 · N20-Motoren · PlatformIO</p><div class="links"><a href="https://github.com/unposed/Desk-Robot">Code auf GitHub</a></div></div>
+<div class="card"><h3>Focus Tycoon</h3><p>Ein Spiel aus echten Aufgaben: Eine KI zerlegt große Aufgaben in kleine Schritte, jeder erledigte Schritt bringt Gold, mit dem man eine Welt aus schwebenden Inseln ausbaut.</p><p class="meta">Python · pygame · Google Gemini API</p><div class="links"><a href="https://github.com/unposed/FocusTycoon">Code auf GitHub</a></div></div>
+<div class="card"><h3>Helping Hands</h3><p>Eine App mit einem KI-Chatbot. Vor dem Start lag der Schwerpunkt auf Tests zur Stabilität und Sicherheit des Chatbots.</p><p class="meta">App-Entwicklung · KI-Integration</p></div>
+<div class="card"><h3>Familienkalender</h3><p>Eine eigene Kalender-Webanwendung für die Familie, als Ersatz für eine fertige App. Termine, Aufgaben und Listen an einem Ort.</p><p class="meta">Webanwendung · privat</p></div>
+<div class="card"><h3>Elektronik-Lernzettel</h3><p>Eine PDF-Serie zu Dioden, Kondensatoren, Spannungsteilern und Transistoren, erzeugt per Python mit einem eigenen Designsystem und gezeichneten Schaltungsskizzen. Dazu Lernmaterial für meine Mathe-Nachhilfe.</p><p class="meta">Python · ReportLab</p></div>
+<div class="card"><h3>Linux-Arbeitsumgebung</h3><p>Debian 13 mit i3, Rofi und picom, bis zur letzten Farbe selbst konfiguriert, dazu eigene Skripte für Fenster-Layouts und Jupyter. Alles versioniert in einem eigenen Dotfiles-Repository.</p><p class="meta">Debian · i3 · Bash · Git</p></div>
+</div>
+</div></section>
+
+<section class="band" id="kenntnisse"><div class="wrap">
+<h2>Kenntnisse</h2>
+<div class="skills">
+<div><h3>Programmierung</h3><p>Python (NumPy, SciPy, Jupyter, ReportLab), Java, Grundlagen in C++</p></div>
+<div><h3>Embedded &amp; Elektronik</h3><p>Arduino, ESP32, PlatformIO, Sensoren und Motoren, Messen mit Oszilloskop und Labornetzteil</p></div>
+<div><h3>Werkzeuge</h3><p>Linux (Debian), Git und GitHub, Bash, CLion, PyCharm</p></div>
+<div><h3>Als Nächstes</h3><p>PCB-Design mit KiCad, CAD mit Fusion 360, ein Roboterarm</p></div>
+</div>
+</div></section>
+
+<footer id="kontakt"><div class="wrap">
+<h2 style="margin:0;font-size:28px">Kontakt</h2>
+<a class="btn" href="https://github.com/unposed">GitHub: unposed</a>
+<span class="meta">Stand: November 2026</span>
+</div></footer>
+
+<script>
+{
+const s=document.getElementById('scope');
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ let g='';
+ for(let i=1;i<10;i++){const x=W*i/10;g+=`<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="#1d2833" stroke-width="${i===5?1.5:1}"/>`}
+ for(let j=1;j<8;j++){const y=H*j/8;g+=`<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="#1d2833" stroke-width="${j===4?1.5:1}"/>`}
+ const hi=H*.16,lo=H*.36,per=W/5;let p=`M0 ${lo}`;
+ for(let k=0;k<5;k++){const a=k*per;p+=` L${a} ${lo} L${a} ${hi} L${a+per/2} ${hi} L${a+per/2} ${lo}`}
+ p+=` L${W} ${lo}`;
+ let q='';const mid=H*.7,amp=H*.2,n=Math.max(200,Math.round(W));
+ for(let i=0;i<=n;i++){const t=i/n,x=t*W;const ph=(t*5)%1;const y=mid-amp*Math.exp(-ph*4.2)*Math.cos(ph*2*Math.PI*3.2);q+=(i?' L':'M')+x.toFixed(1)+' '+y.toFixed(1)}
+ s.innerHTML=g+`<path class="trace" d="${p}" fill="none" stroke="#5b8cff" stroke-width="2.2" stroke-linejoin="round"/><path class="trace" d="${q}" fill="none" stroke="#e08a52" stroke-width="2.2"/>`+(W>420?`<text x="8" y="${hi-8}" fill="#5b8cff" font-size="13" font-family="IBM Plex Mono,monospace">1</text><text x="8" y="${mid-amp-8}" fill="#e08a52" font-size="13" font-family="IBM Plex Mono,monospace">2</text>`:'');
+ for(const t of s.querySelectorAll('.trace')){t.style.setProperty('--len',Math.ceil(t.getTotalLength()))}
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
