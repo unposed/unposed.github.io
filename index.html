@@ -18,6 +18,8 @@ a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
 header{padding:72px 0 0}
 h1{margin:0;font-size:clamp(72px,13vw,148px);line-height:.86;font-weight:800;font-variation-settings:"wdth" 62;letter-spacing:-.01em}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+.foto{width:190px;height:190px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--rule)}
 .sub{margin:22px 0 0;max-width:46ch;color:var(--grey);font-size:19px;line-height:1.5}
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;margin-top:44px;padding:12px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
 .bar nav{display:flex;flex-wrap:wrap;gap:4px 22px}
@@ -44,14 +46,15 @@ figure{margin:20px 0 0;padding:14px 14px 10px;border:1px solid var(--rule);backg
 figcaption{font-size:15px;color:var(--mute);margin-top:6px}
 footer{padding:28px 0 64px;color:var(--mute);font-size:15px}
 @media(max-width:860px){section{grid-template-columns:1fr;padding:44px 0}section>h2{position:static;margin-bottom:18px}section>.body{grid-column:1}}
-@media(max-width:520px){.wrap{padding:0 18px}header{padding-top:44px}.sub,.intro p{font-size:18px}.eq{font-size:19px}.fig{height:240px}.bar{margin-top:32px}}
+@media(max-width:520px){.top{flex-direction:column-reverse;align-items:flex-start;gap:22px}.foto{width:120px;height:120px}.wrap{padding:0 18px}header{padding-top:44px}.sub,.intro p{font-size:18px}.eq{font-size:19px}.fig{height:240px}.bar{margin-top:32px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<h1>Mathis</h1>
-<p class="sub">Q1, Leistungskurse Mathe und Physik, Abitur 2028, aus NRW. Ziel: Studium der Elektrotechnik und Informationstechnik.</p>
+<div class="top"><div><h1>Mathis</h1>
+<p class="sub">Q1, Leistungskurse Mathe und Physik, Abitur 2028, aus NRW. Ziel: Studium der Elektrotechnik und Informationstechnik.</p></div>
+<img class="foto" src="mathis.jpg" width="520" height="520" alt="Foto von Mathis"></div>
 <div class="bar"><nav aria-label="Abschnitte"><a href="#facharbeit">Facharbeit</a><a href="#hackathon">Hackathon</a><a href="#praktika">Praktika</a><a href="#projekte">Projekte</a><a href="#ki">KI</a><a href="#nachhilfe">Nachhilfe</a><a href="#lernen">Was ich kann</a></nav><a href="https://github.com/unposed">GitHub: unposed</a></div>
 </header>
 <main>
